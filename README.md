@@ -1,4 +1,6 @@
 # Vesper
+[![Listed on Rustyard]
+(https://rustyard.store/badge.svg)](https://rustyard.store/apps/vesper-browser/)
 
 Vesper is a desktop web browser for Windows 10 and 11. The interface is written in Rust with `egui` / `eframe`. Web pages render with Microsoft Edge WebView2 through `wry`.
 
